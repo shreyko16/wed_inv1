@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Wedding invitation</title><link rel="stylesheet" href="css/style.css">
+<style>
+@page{margin:0;size:720px 1080px}
+body{width:720px;height:1080px;background:var(--cover) center/100% 100%;padding:55px 46px;print-color-adjust:exact;-webkit-print-color-adjust:exact}body:before{display:none}
+.paper{background:radial-gradient(#fffaf5,#fffaf5ee 65%,#fff6f8d9);outline:4px double #c39a65;outline-offset:-12px;border-radius:48% 48% 4px 4px/21% 21% 4px 4px;padding:43px 32px 34px;height:970px}
+h1{font-size:72px;margin:12px auto 0}h3{font-size:32px;margin:18px 0 5px}p{font-size:21px;margin:10px auto}small{font-size:15px}hr{width:65%;border:0;border-top:1px solid #bb935d;margin:21px auto}
+.line{display:flex;justify-content:space-between;font-size:22px;margin:9px auto;max-width:480px}
+body.social{width:1200px;height:630px;padding:0 0 0 460px;background:var(--scene) left bottom/460px auto no-repeat,var(--cover) right center/740px auto no-repeat}
+.social .paper{background:#fff7efbf;border-radius:0;height:630px;padding-top:94px}.social h1{font-size:86px;margin:30px auto}.social .deity{width:104px}
+</style>
+<body><script src="config.js"></script><script>
+const w=WEDDING,v=w.venue,m=w.events[2],fmt=e=>new Date(e.date+'T12:00:00+05:30').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:w.timezone}),t=x=>(+x.slice(0,2)%12||12)+x.slice(2)+(parseInt(x)<12?' am':' pm')
+for(let k in w.art)document.body.style.setProperty('--'+k,'url("'+new URL('assets/illustrations/'+w.art[k]+'.webp',document.baseURI)+'")')
+let social=location.search.includes('social')
+if(social)document.body.className='social'
+document.body.innerHTML=`<div class="paper"><img class="deity" src="assets/illustrations/${w.art.ganesh}.webp"><div lang="hi">शुभ विवाह</div><h1>${w.groom.split(' ')[0]} & ${w.bride.split(' ')[0]}</h1>`+(social?`<small>${fmt(m)} · ${w.city}</small><hr><p>Join us for our wedding celebrations</p>`:
+`<p>${w.groom} & ${w.bride}</p><hr><p>The ${w.families[0]} and the ${w.families[1]} warmly invite you to celebrate our wedding.</p>`+w.events.map((e,i)=>(i&&e.date===w.events[i-1].date?'':'<h3>'+fmt(e)+'</h3>')+`<div class="line"><b>${e.name}</b><span>${t(e.start)} – ${t(e.end)}</span></div>`).join('')+`<hr><small>Muhurat · ${fmt(m)} · ${t(m.start)} IST</small><h3>${v.name}</h3><p>${v.address}</p><div class="row"><a href="${v.maps}">View on Google Maps</a><a class="primary" href="${w.links.rsvp}">Confirm attendance</a></div>`)+'</div>'
+</script>
