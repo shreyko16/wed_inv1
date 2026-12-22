@@ -12,6 +12,6 @@ window.WEDDING={
  events:[
  {name:"Simant Pujan",art:"welcome",date:"2027-02-23",start:"17:30",end:"20:30",description:"Join our families for a traditional Maharashtrian welcome.",dress:"Festive silks, saris or kurtas with a touch of gold.",colors:{"Jade":"#428473","Old rose":"#B67180","Apricot":"#F1B486"}},
  {name:"Haldi & Sangeet",art:"music",date:"2027-02-23",start:"20:30",end:"22:00",description:"An evening of turmeric, laughter and dancing. Bring your favourite moves!",dress:"Light florals or festive separates you can dance in. Add a little shimmer for the Sangeet.",colors:{"Marigold":"#EAA32C","Watermelon":"#DF7081","Aqua":"#79BEC1"}},
- {name:"Wedding Ceremony",art:"wedding",date:"2027-02-24",start:"12:30",end:"15:30",description:"Be with us as the antarpat falls and we exchange garlands.",dress:"Traditional saris, dhotis or silk kurtas in jewel tones.",colors:{"Peacock blue":"#196980","Jamun":"#693563","Leaf green":"#61834D"}},
+ {name:"Wedding Ceremony",art:"wedding",date:"2027-02-24",start:"08:30",end:"14:30",description:"Be with us as the antarpat falls and we exchange garlands.",dress:"Traditional saris, dhotis or silk kurtas in jewel tones.",colors:{"Peacock blue":"#196980","Jamun":"#693563","Leaf green":"#61834D"}},
  {name:"Reception",art:"evening",date:"2027-02-24",start:"17:30",end:"21:30",description:"Celebrate our first evening as a married couple over dinner and conversation.",dress:"Evening saris, bandhgalas or tailored suits in rich, muted shades.",colors:{"Wine":"#772F48","Steel blue":"#516981","Pewter":"#777580"}}]
 }
