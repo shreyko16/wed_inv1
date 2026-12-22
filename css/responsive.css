@@ -1,0 +1,14 @@
+@media(min-aspect-ratio: 7/10){
+#home{background:var(--silk) center/cover}
+#home:before{content:"";position:absolute;inset:0;background:var(--scene) center/100% 100%;width:min(100%,68svh);margin:auto;z-index:-1;box-shadow:0 0 50px #48142d55}
+}
+@media(max-aspect-ratio:7/10){#home{background-size:100% 100%}.sheet{width:100%}}
+@media(max-width:760px){
+body{font-size:19px}section{padding:74px 5%}.gallery,.events{grid-template-columns:1fr 1fr;gap:12px}.events,.family{grid-template-columns:1fr;gap:24px}
+nav{width:95%;max-width:470px;justify-content:space-evenly;font-size:min(3.15vw,14px);padding:5px;gap:0;letter-spacing:.03em}nav a{padding:10px 4px}
+.intro{margin-top:10svh}.intro p{max-width:85%}.intro .row{gap:4px}#count{gap:4%}.row{gap:7px}.row>*{padding:10px 14px;font-size:16px}
+.skip{font-size:14px}.arch{padding:30px 6% 10px}.arch h3{font-size:29px}#years button{font-size:17px}
+}
+@media(max-height:520px) and (orientation:landscape){
+.intro{margin-top:4svh}.intro [lang],.intro small,.intro .row a,.intro p{font-size:12px}.intro h1{margin:.8svh auto}.intro p{margin:3px auto}.intro .row{margin-top:5px}.intro .deity{margin-bottom:3px}.hint{font-size:12px}.caps{font-size:9px}
+}

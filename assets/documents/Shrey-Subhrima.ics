@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SS//Wedding//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:shrey-subhrima-2027-02-23-welcome@wedding.invalid
+DTSTAMP:20261222T024043Z
+DTSTART:20270223T120000Z
+DTEND:20270223T150000Z
+SUMMARY:Shrey & Subhrima • Simant Pujan
+LOCATION:Madhav Banquet\, Sector 19A\, Nerul East\, Near Haware Mall\, Nav
+ i Mumbai\, Maharashtra\, India
+DESCRIPTION:Join our families for a traditional Maharashtrian welcome.\nht
+ tps://maps.app.goo.gl/FhF39qSYoiCsoDm69
+URL:https://maps.app.goo.gl/FhF39qSYoiCsoDm69
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:Simant Pujan
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shrey-subhrima-2027-02-23-music@wedding.invalid
+DTSTAMP:20261222T024043Z
+DTSTART:20270223T150000Z
+DTEND:20270223T163000Z
+SUMMARY:Shrey & Subhrima • Haldi & Sangeet
+LOCATION:Madhav Banquet\, Sector 19A\, Nerul East\, Near Haware Mall\, Nav
+ i Mumbai\, Maharashtra\, India
+DESCRIPTION:An evening of turmeric\, laughter and dancing. Bring your favo
+ urite moves!\nhttps://maps.app.goo.gl/FhF39qSYoiCsoDm69
+URL:https://maps.app.goo.gl/FhF39qSYoiCsoDm69
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:Haldi & Sangeet
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shrey-subhrima-2027-02-24-wedding@wedding.invalid
+DTSTAMP:20261222T024043Z
+DTSTART:20270224T070000Z
+DTEND:20270224T100000Z
+SUMMARY:Shrey & Subhrima • Wedding Ceremony
+LOCATION:Madhav Banquet\, Sector 19A\, Nerul East\, Near Haware Mall\, Nav
+ i Mumbai\, Maharashtra\, India
+DESCRIPTION:Be with us as the antarpat falls and we exchange garlands.\nht
+ tps://maps.app.goo.gl/FhF39qSYoiCsoDm69
+URL:https://maps.app.goo.gl/FhF39qSYoiCsoDm69
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:Wedding Ceremony
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:shrey-subhrima-2027-02-24-evening@wedding.invalid
+DTSTAMP:20261222T024043Z
+DTSTART:20270224T120000Z
+DTEND:20270224T160000Z
+SUMMARY:Shrey & Subhrima • Reception
+LOCATION:Madhav Banquet\, Sector 19A\, Nerul East\, Near Haware Mall\, Nav
+ i Mumbai\, Maharashtra\, India
+DESCRIPTION:Celebrate our first evening as a married couple over dinner an
+ d conversation.\nhttps://maps.app.goo.gl/FhF39qSYoiCsoDm69
+URL:https://maps.app.goo.gl/FhF39qSYoiCsoDm69
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:Reception
+END:VALARM
+END:VEVENT
+END:VCALENDAR
