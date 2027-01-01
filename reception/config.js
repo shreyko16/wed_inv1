@@ -6,10 +6,10 @@ window.WEDDING={
  music:{source:"../assets/audio/santoor.mp3",volume:.25},
  art:{curtains:"curtains",ritual:"ritual",cover:"cover",scene:"scene",bow:"bow",ganesh:"ganesh",closing:"closing",silk:"silk"},
  sections:["Home","Our invitation","Save the date","From Us to Forever","Our Wedding Reception","Our moments","Our traditions","Blessed by Our Families","The Celebration Awaits You","We Would Love to Celebrate With You","And So, Our Forever Begins…"],
- invitationImage:"card.webp",
- invitation:"Some occasions become truly special when celebrated with those who hold a special place in our hearts. With hearts filled with joy and gratitude, we cordially invite you to the Wedding Reception of our beloved Shrey and Subhrima. We would be honoured to have you and your family join us for an evening of celebration, togetherness and dinner, and bless the newlyweds as they embark upon their journey of marital bliss. Wednesday, 24 February 2027, 5:30 PM onwards. Madhav Banquet, Navi Mumbai. With love and warm regards, The Kothavade & Lodh Families",
+ invitationImage:"card.webp?v=1830",
+ invitation:"Some occasions become truly special when celebrated with those who hold a special place in our hearts. With hearts filled with joy and gratitude, we cordially invite you to the Wedding Reception of our beloved Shrey and Subhrima. We would be honoured to have you and your family join us for an evening of celebration, togetherness and dinner, and bless the newlyweds as they embark upon their journey of marital bliss. Wednesday, 24 February 2027, 6:30 PM – 9:30 PM IST. Madhav Banquet, Navi Mumbai. With love and warm regards, The Kothavade & Lodh Families",
  story:[[2022,"Where our journey began",""],[2023,"Growing together",""],[2024,"Beautiful memories",""],[2025,"Another chapter of us",""],[2026,"A promise of forever",""],[2027,"Our wedding",""]],
  photos:[["DSC00399.JPG","A little twirl"],["DSC00389.JPG","Just us"],["DSC00513.JPG","A promise in gold"],["DSC00393.JPG","A dance to remember"],["DSC00129.JPG","With the blessings of our elders"],["DSC00730.JPG","Together with our families"]],
  events:[
- {name:"Reception",art:"evening",date:"2027-02-24",start:"17:30",end:"21:30",description:"Celebrate our first evening as a married couple over dinner and conversation.",dress:"Evening saris, bandhgalas or tailored suits in rich, muted shades.",colors:{"Wine":"#772F48","Steel blue":"#516981","Pewter":"#777580"}}]
+ {name:"Reception",art:"evening",date:"2027-02-24",start:"18:30",end:"21:30",description:"Celebrate our first evening as a married couple over dinner and conversation.",dress:"Evening saris, bandhgalas or tailored suits in rich, muted shades.",colors:{"Wine":"#772F48","Steel blue":"#516981","Pewter":"#777580"}}]
 }
