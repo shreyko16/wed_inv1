@@ -20,5 +20,5 @@ $('#map').innerHTML = `
   </figure>
 </div>`+
 row(link('Open Google Maps',V.maps,'primary'),directions,link('Apple Maps','https://maps.apple.com/?ll='+V.pin+'&q='+encodeURIComponent(V.name)),button('Copy address','copy:address'),button('Share location','share:map'),link('Book a cab','https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]='+V.pin.split(',')[0]+'&dropoff[longitude]='+V.pin.split(',')[1]+'&dropoff[nickname]='+encodeURIComponent(V.name))) +
-'<p id="cab-note" lang="hi-Latn" style="font-size:17px;margin:12px auto 0;text-wrap:balance"><em>Shaadi mein zaroor aana, par cab ka bill saath mat laana! 😉</em></p>'
+'<p id="cab-note" lang="hi-Latn" style="font-size:17px;margin:12px auto 0;text-wrap:balance"><em>Shaadi mein zaroor aana, par cab ka bill khud se bhar dena! 😉</em></p>'
 $('#map a[href*="m.uber.com"]').setAttribute('aria-describedby', 'cab-note')
