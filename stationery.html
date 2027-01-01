@@ -8,7 +8,7 @@ h1{font-size:72px;margin:12px auto 0}h3{font-size:32px;margin:18px 0 5px}p{font-
 body.social{width:1200px;height:630px;padding:0 0 0 460px;background:var(--scene) left bottom/460px auto no-repeat,var(--cover) right center/740px auto no-repeat}
 .social .paper{background:#fff7efbf;border-radius:0;height:630px;padding-top:94px}.social h1{font-size:86px;margin:30px auto}.social .deity{width:104px}
 </style>
-<body><script src="config.js"></script><script>
+<body><script src="config.js?v=rsvp1"></script><script>
 const w=WEDDING,v=w.venue,m=w.events[2],fmt=e=>new Date(e.date+'T12:00:00+05:30').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:w.timezone}),t=x=>(+x.slice(0,2)%12||12)+x.slice(2)+(parseInt(x)<12?' am':' pm')
 for(let k in w.art)document.body.style.setProperty('--'+k,'url("'+new URL('assets/illustrations/'+w.art[k]+'.webp',document.baseURI)+'")')
 let social=location.search.includes('social')

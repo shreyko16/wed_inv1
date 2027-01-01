@@ -2,7 +2,7 @@ window.WEDDING={
  groom:"Shrey Kothavade",bride:"Subhrima Lodh",monogram:"S&S",
  families:["Kothavade Family","Lodh Family"],city:"Navi Mumbai",timezone:"Asia/Kolkata",
  venue:{name:"Madhav Banquet",address:"Sector 19A, Nerul East, Near Haware Mall, Navi Mumbai, Maharashtra, India",pin:"19.0244763,73.0229465",maps:"https://maps.app.goo.gl/FhF39qSYoiCsoDm69"},
- links:{rsvp:"https://forms.gle/Y1k9nFmV7rN5r5HH8",wishes:"",website:"",album:"https://drive.google.com/drive/folders/1DDMKV1qy2FYbLSvC2ckzL2gD6DiM0-fS?usp=drive_link",pdf:"Reception.pdf"},
+ links:{rsvp:"https://script.google.com/macros/s/AKfycbzJKtx_fERQpDguFs_j-r47_0qoO16gGbdNB8aBYRf0lEDtq3feV5xqVtreDJadZ5NM/exec?invite=reception",wishes:"",website:"",album:"https://drive.google.com/drive/folders/1DDMKV1qy2FYbLSvC2ckzL2gD6DiM0-fS?usp=drive_link",pdf:"Reception.pdf"},
  music:{source:"../assets/audio/santoor.mp3",volume:.25},
  art:{curtains:"curtains",ritual:"ritual",cover:"cover",scene:"scene",bow:"bow",ganesh:"ganesh",closing:"closing",silk:"silk"},
  sections:["Home","Our invitation","Save the date","From Us to Forever","Our Wedding Reception","Our moments","Our traditions","Blessed by Our Families","The Celebration Awaits You","We Would Love to Celebrate With You","And So, Our Forever Begins…"],
