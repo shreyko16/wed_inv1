@@ -12,3 +12,23 @@ nav{width:95%;max-width:470px;justify-content:space-evenly;font-size:min(3.15vw,
 @media(max-height:520px) and (orientation:landscape){
 .intro{margin-top:4svh}.intro [lang],.intro small,.intro .row a,.intro p{font-size:12px}.intro h1{margin:.8svh auto}.intro p{margin:3px auto}.intro .row{margin-top:5px}.intro .deity{margin-bottom:3px}.hint{font-size:12px}.caps{font-size:9px}
 }
+
+/* Accent the dates without resizing the names or moving the ribbon. */
+.caps time,.intro time,article small,.arch h3,.arch .selected {
+ color:#451733;font-weight:700;letter-spacing:.045em
+}
+.caps time,.intro time{font-size:1.38em;line-height:1.1;white-space:nowrap}
+article small{font-size:clamp(16px,4.6vw,18px)}
+.arch h3{font-size:clamp(34px,4vw,47px);letter-spacing:0}
+.arch .selected{font-size:1.32em;line-height:1.44;letter-spacing:0}
+@media(max-height:520px) and (orientation:landscape){
+ .intro small{font-size:min(12px,2.4svh);letter-spacing:.05em}
+ .caps{line-height:1.2;letter-spacing:.05em}
+}
+.arch .selected i:after{translate:-50% -40%}
+.coverText:has(.caps br) h1{margin:1.55cqh 0 .65cqh}
+.coverText .caps{line-height:1.18}
+@media(max-height:520px){
+ .coverText h1{margin-top:2.5cqh}
+ .coverText .caps{font-size:2cqh}
+}

@@ -22,14 +22,14 @@ actions.close=()=>dialog.close()
 document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(el){let [k,v]=el.dataset.action.split(':');actions[k](v,el)}})
 let timer
 function notify(s){$('output').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('output').textContent='',2800)}
-$('#cover').innerHTML=`<div class="sheet"><div class="front"><div class="coverText">${deity}<div lang="hi">शुभ विवाह</div><h1>${names}</h1><div class="caps">${date(M)} • ${W.city}</div></div>
+$('#cover').innerHTML=`<div class="sheet"><div class="front"><div class="coverText">${deity}<div lang="hi">शुभ विवाह</div><h1>${names}</h1><div class="caps"><time datetime="${M.date}">${date(M)}</time> • ${W.city}</div></div>
 <div class="bow"><i></i><i></i></div><button id="pearl" aria-label="Pull the pearl or tap to open"><span></span></button>
 <button class="hint" data-action="open">Pull the pearl to unveil our celebration</button></div><div class="curtain"></div></div>${button('Skip animation','skip','skip')}`
 function eventCard(e,i){return `<article><img loading="lazy" src="${art(e.art)}" alt=""><div><small>${date(e,{weekday:'long',day:'numeric',month:'long'})}</small><h3>${e.name}</h3><b>${i===2?'Muhurat · ':''}${range(e)}</b><p>${V.name} · ${W.city}</p>
 <details><summary>Event details & dress code</summary><p>${e.description}</p>${e.dress}</details>
 ${row(button('Add to calendar','cal:'+i,'primary'),invite,directions,pin,button('Share event','share:'+i),button('Copy details','copy:'+i))}</div></article>`}
 const pages=[
-`<div class="intro">${deity}<div lang="hi">श्री गणेशाय नमः</div><h1>${names}</h1><small>${date(M)} · ${W.city}, India</small><p>Two hearts, two families, one beautiful beginning.</p>${row(link('Save the date','#date'),link('Explore our celebrations ↓','#events'))}</div>`,
+`<div class="intro">${deity}<div lang="hi">श्री गणेशाय नमः</div><h1>${names}</h1><small><time datetime="${M.date}">${date(M)}</time> · ${W.city}, India</small><p>Two hearts, two families, one beautiful beginning.</p>${row(link('Save the date','#date'),link('Explore our celebrations ↓','#events'))}</div>`,
 `<div class="envelope"><div class="flap"></div>${button(W.monogram,'letter','seal')}<div class="letter"><button data-action="card" aria-label="Enlarge wedding invitation" aria-describedby="card-text"><img src="${W.invitationImage}" width="1024" height="1536" alt="Shrey and Subhrima wedding invitation"></button><span hidden id="card-text">${W.invitation}</span></div></div><p id="tap">Tap the wax seal to open</p>${row(link('Wedding details','#events'),pdf)}`,
 `<div class="arch"><div class="stamp">${W.monogram}</div><h3>${date(M,{month:'long',year:'numeric'})}</h3><div id="grid"></div><p>Muhurat · ${time(M.start)} IST</p></div><div id="count"></div>${row(calendar,ics)}`,
 `<div id="years">${W.story.map(([y],i)=>button(y,'year:'+i)).join('')}</div><div id="memory"></div>`,
