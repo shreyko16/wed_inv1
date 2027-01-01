@@ -38,3 +38,11 @@ article small{font-size:clamp(16px,4.6vw,18px)}
 #memory .row{margin:10px auto}
 #memory .row button{min-width:44px;min-height:44px}
 #memory .story-count{min-width:4em;font:18px Book}
+
+.parents,.regards{font:600 clamp(18px,4.7vw,24px)/1.4 Book,serif;color:var(--wine);text-wrap:balance;margin:26px auto}
+.parents{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px;max-width:860px}
+.parents small{display:block;margin-bottom:4px}
+.regards{display:grid;gap:4px}
+.regards em,.regards span{font-size:.9em;font-weight:400}
+.regards em{margin-bottom:5px}
+.regards span{margin-top:5px}

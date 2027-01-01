@@ -1,5 +1,6 @@
 window.WEDDING={
  groom:"Shrey Kothavade",bride:"Subhrima Lodh",monogram:"S&S",
+ parents:{groom:"Mr. Sanjeev & Mrs. Smita Kothavade",bride:"Mr. Utpal & Mrs. Barnali Lodh"},
  families:["Kothavade Family","Lodh Family"],city:"Navi Mumbai",timezone:"Asia/Kolkata",
  venue:{name:"Madhav Banquet",address:"Sector 19A, Nerul East, Near Haware Mall, Navi Mumbai, Maharashtra, India",pin:"19.0244763,73.0229465",maps:"https://maps.app.goo.gl/FhF39qSYoiCsoDm69"},
  links:{rsvp:"https://script.google.com/macros/s/AKfycbzJKtx_fERQpDguFs_j-r47_0qoO16gGbdNB8aBYRf0lEDtq3feV5xqVtreDJadZ5NM/exec",wishes:"",website:"",album:"https://drive.google.com/drive/folders/1DDMKV1qy2FYbLSvC2ckzL2gD6DiM0-fS?usp=drive_link",pdf:"assets/documents/Shrey-Subhrima.pdf?v=m1150"},
