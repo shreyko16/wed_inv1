@@ -26,7 +26,7 @@ $('#cover').innerHTML=`<div class="sheet"><div class="front"><div class="coverTe
 <div class="bow"><i></i><i></i></div><button id="pearl" aria-label="Pull the pearl or tap to open"><span></span></button>
 <button class="hint" data-action="open">Pull the pearl to unveil our celebration</button></div><div class="curtain"></div></div>${button('Skip animation','skip','skip')}`
 function eventCard(e,i){return `<article><img loading="lazy" src="${art(e.art)}" alt=""><div><small>${date(e,{weekday:'long',day:'numeric',month:'long'})}</small><h3>${e.name}</h3><b>${range(e)}</b><p>${V.name} · ${W.city}</p>
-<details><summary>Event details & dress code</summary><p>${e.description}</p>${e.dress}<div class="swatches">${Object.entries(e.colors).map(([s,c])=>`<span><i style="background:${c}"></i>${s}<br>${c}</span>`).join('')}</div></details>
+<details><summary>Event details & dress code</summary><p>${e.description}</p>${e.dress}</details>
 ${row(button('Add to calendar','cal:'+i,'primary'),invite,directions,pin,button('Share event','share:'+i),button('Copy details','copy:'+i))}</div></article>`}
 const pages=[
 `<div class="intro">${deity}<div lang="hi">श्री गणेशाय नमः</div><h1>${names}</h1><small>${date(M)} · ${W.city}, India</small><p>Join us for our wedding reception.</p>${row(link('Save the date','#date'),link('Reception details ↓','#events'))}</div>`,
@@ -35,7 +35,7 @@ const pages=[
 `<div id="years">${W.story.map(([y],i)=>button(y,'year:'+i)).join('')}</div><div id="memory"></div>`,
 `<div class="events">${E.map(eventCard).join('')}</div>`,
 `<p>A little love, a little laughter, a lifetime of memories.</p><div class="gallery">${W.photos.map((_,i)=>photo(i)).join('')}</div>${L.album?row(link('View more memories',L.album)):''}`,
-`<p>Our families bring together the traditions of Maharashtra and Bengal.</p><div class="ritual"><img loading="lazy" src="${art('ritual')}" alt="Maharashtrian nath, lotus and a conch"><details><summary>Pearls of Maharashtra</summary>The delicate pearl strands of the mundavalya inspire the pearl you pulled to open this invitation.</details><details><summary>A touch of Bengal</summary>The delicate white patterns of alpana, traditionally drawn with rice paste for auspicious occasions, inspire our floral ornaments.</details></div>`,
+`<p>Our families bring together the traditions of Maharashtra and Bengal.</p><div class="ritual"><img loading="lazy" src="${art('ritual')}" alt="Maharashtrian nath, lotus and a conch"><details><summary>Pearls of Maharashtra</summary>The delicate pearl strands of the mundavalya inspire the pearl you pulled to open this invitation.</details><details><summary>A touch of Bengal · Totto</summary>We’re celebrating Subhrima’s Bengali heritage with Totto, a wedding tradition in which our families exchange beautifully decorated trays of sweets, clothes and other gifts as a gesture of love and welcome.</details></div>`,
 `<h3>${W.families.join(' & ')}</h3><div class="family">${photo(4)+photo(5)}</div><p>With the blessings of our elders and the warmth of our friends, we look forward to welcoming you.</p>${wishes}`,
 `<h3>${V.name}</h3><p>${V.address}</p><div id="map"></div>`,
 `<p>Will you join us? Please let us know if you can attend our reception. We look forward to saving you a place.</p>${row(link('Confirm your attendance',L.rsvp,'primary'),wishes,link('Reception details','#events'))}`,

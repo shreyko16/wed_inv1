@@ -11,5 +11,5 @@ window.WEDDING={
  story:[[2022,"Where our journey began",""],[2023,"Growing together",""],[2024,"Beautiful memories",""],[2025,"Another chapter of us",""],[2026,"A promise of forever",""],[2027,"Our wedding",""]],
  photos:[["DSC00399.JPG","A little twirl"],["DSC00389.JPG","Just us"],["DSC00513.JPG","A promise in gold"],["DSC00393.JPG","A dance to remember"],["DSC00129.JPG","With the blessings of our elders"],["DSC00730.JPG","Together with our families"]],
  events:[
- {name:"Reception",art:"evening",date:"2027-02-24",start:"18:30",end:"21:30",description:"Celebrate our first evening as a married couple over dinner and conversation.",dress:"Evening saris, bandhgalas or tailored suits in rich, muted shades.",colors:{"Wine":"#772F48","Steel blue":"#516981","Pewter":"#777580"}}]
+ {name:"Reception",art:"evening",date:"2027-02-24",start:"18:30",end:"21:30",description:"Celebrate our first evening as a married couple over dinner and conversation.",dress:"Evening saris, bandhgalas or tailored suits."}]
 }
