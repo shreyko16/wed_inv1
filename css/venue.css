@@ -1,0 +1,13 @@
+.venue-pair{display:grid;grid-template-columns:1fr 1.8fr;gap:24px;align-items:start;max-width:950px;margin:32px auto 16px}
+.venue-pair figure{margin:0}
+.venue-media{display:block;width:100%;padding:7px;border:1px solid #b18b59;background:#fff9f2;box-shadow:0 6px 16px #62334526}
+.venue-media img{width:100%;height:auto}
+.venue-media span{display:block;padding:9px 0 3px;font:bold 17px Book}
+.venue-pair figcaption{font:13px/1.6 sans-serif;margin-top:8px}
+.venue-pair figcaption a{text-decoration:underline}
+dialog:has(.venue-full){width:min(94vw,800px);padding:46px 8px 10px}
+.venue-full{max-height:80dvh;width:auto}
+@media(max-width:720px){
+ .venue-pair{grid-template-columns:1fr;gap:22px;max-width:510px}
+ .venue-pair button{width:min(100%,310px);margin:auto}
+}
