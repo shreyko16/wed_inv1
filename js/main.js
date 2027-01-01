@@ -30,7 +30,7 @@ function eventCard(e,i){return `<article><img loading="lazy" src="${art(e.art)}"
 ${row(button('Add to calendar','cal:'+i,'primary'),invite,directions,pin,button('Share event','share:'+i),button('Copy details','copy:'+i))}</div></article>`}
 const pages=[
 `<div class="intro">${deity}<div lang="hi">श्री गणेशाय नमः</div><h1>${names}</h1><small>${date(M)} · ${W.city}, India</small><p>Two hearts, two families, one beautiful beginning.</p>${row(link('Save the date','#date'),link('Explore our celebrations ↓','#events'))}</div>`,
-`<div class="envelope"><div class="flap"></div>${button(W.monogram,'letter','seal')}<div class="letter"><p>${W.invitation.replaceAll('\n','</p><p>')}</p><em>With love,</em><b>${W.families.join(' & ')}</b></div></div><p id="tap">Tap the wax seal to open</p>${row(link('Wedding details','#events'),pdf)}`,
+`<div class="envelope"><div class="flap"></div>${button(W.monogram,'letter','seal')}<div class="letter"><button data-action="card" aria-label="Enlarge wedding invitation" aria-describedby="card-text"><img src="${W.invitationImage}" width="1024" height="1536" alt="Shrey and Subhrima wedding invitation"></button><span hidden id="card-text">${W.invitation}</span></div></div><p id="tap">Tap the wax seal to open</p>${row(link('Wedding details','#events'),pdf)}`,
 `<div class="arch"><div class="stamp">${W.monogram}</div><h3>${date(M,{month:'long',year:'numeric'})}</h3><div id="grid"></div><p>Muhurat · ${time(M.start)} IST</p></div><div id="count"></div>${row(calendar,ics)}`,
 `<div id="years">${W.story.map(([y],i)=>button(y,'year:'+i)).join('')}</div><div id="memory"></div>`,
 `<div class="events">${E.map(eventCard).join('')}</div>${row(ics)}`,
@@ -52,8 +52,21 @@ actions.letter=()=>{
  env.classList.add('revealing')
  setTimeout(()=>{
   env.classList.replace('revealing','opened')
-  tap.innerHTML=button('Replay envelope','letter')
+  tap.innerHTML='Tap the invitation to enlarge<br>'+button('Replay envelope','letter')
   ScrollTrigger.refresh()
  },reduce?0:940)
 }
 document.addEventListener('toggle',()=>ScrollTrigger.refresh(),true)
+
+actions.card=()=>{
+ popup('<div class="card-view"><img src="'+W.invitationImage+'" alt="'+W.invitation+'"></div>'+row(button('Zoom in','cardZoom')))
+ dialog.scrollTop=0
+ $('.card-view img').onclick=actions.cardZoom
+}
+actions.cardZoom=()=>{
+ const view=$('.card-view')
+ const enlarged=view.classList.toggle('enlarged')
+ view.scrollLeft=(view.scrollWidth-view.clientWidth)/2
+ view.scrollTop=0
+ $('dialog [data-action="cardZoom"]').textContent=enlarged?'Zoom out':'Zoom in'
+}

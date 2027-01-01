@@ -6,7 +6,8 @@ window.WEDDING={
  music:{source:"assets/audio/santoor.mp3",volume:.25},
  art:{curtains:"curtains",ritual:"ritual",cover:"cover",scene:"scene",bow:"bow",ganesh:"ganesh",closing:"closing",silk:"silk"},
  sections:["Home","Our invitation","Save the date","From Us to Forever","Let the Celebrations Begin","Our moments","Our traditions","Blessed by Our Families","The Celebration Awaits You","We Would Love to Celebrate With You","And So, Our Forever Begins…"],
- invitation:"Dear family and friends,\nWith the blessings of our families, we invite you to join us as we take our first steps together as husband and wife.\nFrom the first welcome to the last dance, the part we look forward to most is sharing these moments with you.",
+ invitationImage:"assets/illustrations/invitation.webp",
+ invitation:"Some occasions become truly special when celebrated with those who hold a special place in our hearts. With hearts filled with joy and gratitude, we invite you to witness the sacred union of our beloved Shrey and Subhrima. We would be honoured to have you and your family grace this joyous occasion with your presence, partake in the celebrations and bless the couple as they begin their journey of marital bliss. With love and warm regards, The Kothavade & Lodh Families",
  story:[[2022,"Where our journey began",""],[2023,"Growing together",""],[2024,"Beautiful memories",""],[2025,"Another chapter of us",""],[2026,"A promise of forever",""],[2027,"Our wedding",""]],
  photos:[["DSC00399.JPG","A little twirl"],["DSC00389.JPG","Just us"],["DSC00513.JPG","A promise in gold"],["DSC00393.JPG","A dance to remember"],["DSC00129.JPG","With the blessings of our elders"],["DSC00730.JPG","Together with our families"]],
  events:[

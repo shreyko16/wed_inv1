@@ -55,3 +55,12 @@ aside button:first-child{font:16px sans-serif}#cover:has(.front[style*="opacity:
 #memory .stamp{font:24px Book}
 #venue .location{background-size:100% auto}
 @media(max-width:360px){.intro .row a{padding:.55em .6em}.intro p{font-size:16px}}
+
+.envelope .letter{padding:0;outline:none}
+.letter button,.letter img{display:block;width:100%;height:auto;cursor:zoom-in}
+dialog:has(.card-view){width:min(96vw,1060px);padding:44px 10px 12px}
+.card-view{overflow:auto;max-height:70dvh}
+.card-view img{width:min(100%,46dvh);cursor:zoom-in}
+.card-view.enlarged img{max-width:none;width:max(100%,760px);cursor:zoom-out}
+dialog:has(.card-view) .row{margin-top:8px}
+.envelope.opened{z-index:5}
