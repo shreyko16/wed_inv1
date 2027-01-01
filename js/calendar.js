@@ -1,6 +1,6 @@
 const iso=(e,key)=>new Date(e.date+'T'+e[key]+':00+05:30').toISOString().slice(0,19)+'Z',
  stamp=s=>s.replace(/[-:]/g,''),place=V.name+', '+V.address,
- title=e=>names+' • '+e.name,desc=e=>e.description+'\n'+V.maps,
+ title=e=>names+' • '+e.name,desc=e=>e.description+(e.lunch?'\n'+range(e):'')+'\n'+V.maps,
  esc=s=>s.replace(/[\\,;]/g,'\\$&').replace(/\n/g,'\\n')
 function fold(s){let line='',out='';for(let ch of s){if(new TextEncoder().encode(line+ch).length>74){out+=line+'\r\n ';line=''}line+=ch}return out+line}
 function fileContent(events){

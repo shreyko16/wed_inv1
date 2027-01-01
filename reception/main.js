@@ -24,7 +24,7 @@ let timer
 function notify(s){$('output').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('output').textContent='',2800)}
 $('#cover').innerHTML=`<div class="sheet"><div class="front"><div class="coverText">${deity}<div lang="hi">शुभ विवाह</div><h1>${names}</h1><div class="caps">Wedding Reception<br><time datetime="${M.date}">${date(M)}</time> • ${W.city}</div></div>
 <div class="bow"><i></i><i></i></div><button id="pearl" aria-label="Pull the pearl or tap to open"><span></span></button>
-<button class="hint" data-action="open">Pull the pearl to unveil our celebration</button></div><div class="curtain"></div></div>${button('Skip animation','skip','skip')}`
+<button class="hint" data-action="open">Pull the pearl to unveil our invitation</button></div><div class="curtain"></div></div>${button('Skip animation','skip','skip')}`
 function eventCard(e,i){return `<article><img loading="lazy" src="${art(e.art)}" alt=""><div><small>${date(e,{weekday:'long',day:'numeric',month:'long'})}</small><h3>${e.name}</h3><b>${range(e)}</b><p>${V.name} · ${W.city}</p>
 <details><summary>Event details & dress code</summary><p>${e.description}</p>${e.dress}</details>
 ${row(button('Add to calendar','cal:'+i,'primary'),invite,directions,pin,button('Share event','share:'+i),button('Copy details','copy:'+i))}</div></article>`}
